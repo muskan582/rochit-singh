@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Landing page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body {
+      background-color: #ffffff;
+      color: #111;
+      text-align: center;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 20px 15px;
+    }
+    h1 { color: #0077ff; font-size: 22px; margin-top: 35px; text-transform: uppercase; }
+    p { font-size: 15px; margin: 8px 0; }
+    .timer { font-size: 18px; margin-top: 10px; font-weight: bold; color: #ff6600; }
+    .profile img {
+      width: 160px; border-radius: 50%; margin: 18px 0;
+      border: 3px solid #0077ff; box-shadow: 0 0 15px rgba(0,119,255,0.3);
+      object-fit: cover;
+    }
+    .view-btn {
+      padding: 12px 28px; background: linear-gradient(45deg,#0077ff,#00c6ff);
+      color:#fff; border-radius:30px; text-decoration:none;
+      font-weight:600; display:inline-block; margin-top:10px;
+    }
+    h2 { color:#0077ff; font-size:18px; margin-top:8px; }
+    .footer { font-size:13px; opacity:.8; margin-top:15px; }
+    .credit { margin-top:18px; font-size:13px; font-weight:600; color:#333; opacity:.9; }
+    .credit a { color:#0077ff; text-decoration:none; font-weight:700; }
+    .disclaimer {
+      background:#f7f7f7; font-size:12px; padding:8px 10px;
+      border-top:1px solid #ddd; border-radius:8px 8px 0 0;
+      margin-top:15px; line-height:1.4;
+    }
+    .footer-links {
+      font-size:13px; display:flex; justify-content:center;
+      gap:4px; padding:5px 0 10px; background:#f7f7f7;
+      border-radius:0 0 8px 8px;
+    }
+    .footer-links a { color:#0077ff; text-decoration:none; }
+    @media (max-width:600px){
+      h1{font-size:18px;} p{font-size:14px;}
+      .profile img{width:120px;} .view-btn{padding:10px 22px;font-size:14px;}
+      h2{font-size:16px;} .disclaimer{font-size:11px;}
+    }
+  </style>
+
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1176364127394348');
+fbq('track', 'PageView');
+</script>
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1176364127394348&ev=PageView&noscript=1"/>
+</noscript>
+
+</head>
+
+<body>
+  <main>
+    <h1>Rochit Singh™</h1>
+    <p>💰Master the Markets with True Educational Awareness.🎯</p>
+
+    <div class="timer">
+      <span id="countdown">5</span> SECONDS
+    </div>
+
+    <div class="profile">
+      <a href="">
+        <img src="https://divinehaven.online/image/rochit.jpg" alt="Trading Logo" />
+      </a>
+    </div>
+
+    <h2>90,000 Subscribers</h2>
+    <p>✅ Turning Market Moves into Opportunities</p>
+
+    <a href="https://telegram.me/+UPD-7ohPqeM1MWJl" class="view-btn">JOIN NOW FOR FREE</a>
+
+    <p class="footer">💎 Precision. Power. Passion 🌍 - Join Now</p>
+  </main>
+
+  <div class="credit">
+    ads managed by  
+    <a href="https://t.me/+TRlJl628l-FkMWE9" target="_blank">@Nexgroww_agency</a>
+  </div>
+
+  <section class="disclaimer">
+    <strong>Disclaimer:</strong> All trading and game-related activities involve risk. 
+    CE & PE EduEmpireX provides information for educational and entertainment purposes only. 
+    We do not guarantee any fixed profits or earnings. Trade responsibly and use your own judgment.
+  </section>
+
+  <div class="footer-links">
+    <a href="https://telegram.me/+UPD-7ohPqeM1MWJl">Privacy Policy</a>
+    <span>|</span>
+    <a href="https://telegram.me/+UPD-7ohPqeM1MWJl">Contact Us</a>
+  </div>
+
+<script>
+  let countdown = 5;
+</script>
+
+</body>
+</html>
